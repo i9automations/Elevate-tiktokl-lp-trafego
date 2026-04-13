@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevate Ecom — TikTok Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="mobile.css?v=3">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+<!-- ========== SEÇÃO 1 — HERO ========== -->
+<section class="s1">
+  <img class="s1-bg" src="assets/hero-bg.webp" alt="" data-parallax="0.08" width="1920" height="900">
+  <div class="s1-overlay"></div>
+  <header class="s1-header">
+    <img class="s1-logo" src="assets/logo-white.webp" alt="Elevate Ecom" width="205" height="48">
+    <span class="s1-divider"></span>
+    <span class="s1-tagline">SUA MARCA ACIMA NOS MARKETPLACES</span>
+  </header>
+  <div class="s1-content">
+    <h1 class="s1-title reveal">
+      SUA MARCA PRECISA ESTAR NO<br>
+      MAIOR CANAL DE VENDAS QUE O BRASIL JÁ VIU!
+    </h1>
+    <p class="s1-sub reveal-up" style="--d:500ms">
+      Somos a operação por trás <strong>das marcas que mais crescem no TikTok Shop</strong>,
+      a plataforma que já cresceu <strong>26x</strong> em receita nos primeiros meses no Brasil.
+    </p>
+    <a href="#forms" class="btn-cta reveal-scale" style="--d:700ms">
+      QUERO ESCALAR NO TIKTOK SHOP
+      <img src="assets/arrow-btn.svg" alt="">
+    </a>
+  </div>
+  <div class="ticker ticker-bottom">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SEÇÃO 2 — TICKER ========== -->
+<section class="s2">
+  <div class="ticker ticker-reverse">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span class="t-cyan">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-red">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-cyan">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-red">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-cyan">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-red">+R$500M EM VENDAS GERADAS</span><span>•</span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span class="t-cyan">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-red">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-cyan">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-red">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        <span class="t-cyan">+300 CLIENTES ATIVOS</span><span>•</span>
+        <span class="t-red">+R$500M EM VENDAS GERADAS</span><span>•</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SEÇÃO 3 — ATENÇÃO + FORMS ========== -->
+<section class="s3">
+  <div class="glow glow-left"></div>
+  <div class="glow glow-right"></div>
+  <div class="s3-text reveal-left">
+    <p class="eyebrow">ATENÇÃO</p>
+    <h2 class="heading">
+      <span class="c-cyan">NÃO SAIA AGORA!</span><br>
+      <span class="light">O TIKTOK SHOP JÁ FATURA MAIS DE</span> <span class="c-red">US$1 MILHÃO</span> <span class="c-red">POR DIA NO BRASIL.</span><br><br>
+      VOCÊ NÃO PODE FICAR<br>
+      DE FORA!
+    </h2>
+  </div>
+  <form id="forms" class="form-card reveal-up" onsubmit="event.preventDefault(); alert('Formulário enviado!');">
+    <label>Nome Completo
+      <input type="text" name="nome">
+    </label>
+    <label>E-mail *
+      <input type="email" name="email" required>
+    </label>
+    <label>Telefone *
+      <input type="tel" name="telefone" required>
+    </label>
+    <label>Qual o nome da sua empresa?
+      <input type="text" name="empresa">
+    </label>
+    <label>Qual o seu faturamento?
+      <input type="text" name="faturamento">
+    </label>
+    <label>Já vende em algum marketplace? *
+      <input type="text" name="marketplace" required>
+    </label>
+    <button type="submit" class="btn-green">Quero falar com um Especialista</button>
+    <small>*Segurança total dos seus dados. Serão usados apenas para contato.</small>
+  </form>
+</section>
+
+<!-- ========== SEÇÃO 4 — SOBRE NÓS ========== -->
+<section class="s4">
+  <div class="s4-team-wrap" data-parallax="0.15">
+    <img class="s4-team" src="assets/team-photo.webp" alt="Equipe Elevate" width="1031" height="1125">
+  </div>
+  <div class="s4-content reveal-right">
+    <p class="eyebrow">SOBRE NÓS</p>
+    <h2 class="heading">
+      <span class="light">A CONSULTORIA DE</span> <span class="c-red">TIKTOK SHOP</span><br>
+      <span class="light">PARCEIRA</span> <span class="c-cyan">DO SEU</span> <span class="c-cyan">CRESCIMENTO</span>
+    </h2>
+    <div class="s4-text stagger">
+      <p>A Elevate não é uma agência de marketing. Somos uma consultoria especializada em operação de TikTok Shop e Marketplaces, do cadastro ao pedido entregue, do conteúdo ao resultado.</p>
+      <p>A operação completa da sua marca no TikTok Shop, conteúdo, ads, creators, catálogo e fulfillment, para que você pare de deixar dinheiro na mesa e comece a escalar de verdade.</p>
+      <p><strong>A ELEVATE É A PARCEIRA ESTRATÉGICA QUE SUA MARCA PRECISA PARA DOMINAR O TIKTOK SHOP.</strong></p>
+      <p>Nosso time multidisciplinar, formado por especialistas em tráfego, conteúdo nativo, gestão de catálogo, creators e inteligência de dados, trabalha em conjunto para que cada aspecto da sua presença no TikTok Shop seja otimizado.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SEÇÃO 6 — RESULTADOS ========== -->
+<section class="s6">
+  <div class="s6-head reveal-up">
+    <p class="eyebrow">RESULTADOS</p>
+    <h2 class="heading"><span class="c-cyan">MAIS DE 300 MARCAS COM RESULTADOS.</span><br><span class="light">ISSO É ELEVATE.</span></h2>
+  </div>
+  <div class="stats">
+    <div class="stat" data-gsap>
+      <img src="assets/icon-money.svg" alt="" width="40" height="40">
+      <h3 data-count="500" data-prefix="+R$" data-suffix="M" data-final="+R$500M">+R$0M</h3>
+      <p>Em vendas geradas para nossos clientes</p>
+    </div>
+    <div class="stat" data-gsap>
+      <img src="assets/icon-brands.svg" alt="" width="40" height="40">
+      <h3 data-count="300" data-prefix="+ DE " data-final="+ DE 300">+ DE 0</h3>
+      <p>Marcas atendidas</p>
+    </div>
+    <div class="stat" data-gsap>
+      <img src="assets/icon-money.svg" alt="" width="40" height="40">
+      <h3 data-count="8" data-prefix="+ DE " data-suffix=" ANOS" data-final="+ DE 8 ANOS">+ DE 0 ANOS</h3>
+      <p>De experiência no Digital</p>
+    </div>
+  </div>
+  <div class="prints">
+    <img class="tilt" data-gsap src="assets/print-02.webp" alt="" width="884" height="662">
+    <img class="tilt" data-gsap src="assets/print-01.webp" alt="" width="1198" height="735">
+    <img class="tilt" data-gsap src="assets/print-03.webp" alt="" width="918" height="323">
+  </div>
+</section>
+
+<!-- ========== SEÇÃO 7 — MÉTODO ========== -->
+<section class="s7">
+  <div class="s7-head reveal-up">
+    <p class="eyebrow">O MÉTODO ELEVATE</p>
+    <h2 class="heading c-red">NUNCA PARE DE VENDER</h2>
+  </div>
+  <div class="s7-wrap stagger">
+    <img class="s7-logo" src="assets/logo-big.webp" alt="Elevate">
+    <div class="s7-item s7-i1">
+      <h4>CREATORS</h4><p>Influenciadores e afiliados amplificando sua marca</p>
+    </div>
+    <div class="s7-item s7-i2">
+      <h4>RETENÇÃO</h4><p>Possibilidade de clientes que voltam e compram mais</p>
+    </div>
+    <div class="s7-item s7-i3">
+      <h4>CONTEÚDO</h4><p>Vídeos e lives que vendem sem parecer anúncio</p>
+    </div>
+    <div class="s7-item s7-i4">
+      <h4>CONVERSÃO</h4><p>Primeira compra convertida direto no app</p>
+    </div>
+    <div class="s7-item s7-i5">
+      <h4>DESCOBERTA</h4><p>Seu produto aparecendo pra quem nem sabia que precisava</p>
+    </div>
+    <div class="s7-item s7-i6">
+      <h4>MONETIZAÇÃO</h4><p>Resultado financeiro verdadeiro todo mês</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SEÇÃO 9 — PLANOS ========== -->
+<section class="s9">
+  <div class="s9-text reveal-left">
+    <p class="eyebrow">PLANOS PERSONALIZADOS</p>
+    <h2 class="heading">
+      <span class="c-red">VOCÊ ESCOLHE A SOLUÇÃO CERTA</span>
+      <span class="light">PARA A FASE QUE</span>
+      <span class="c-cyan">SUA MARCA VIVE HOJE.</span>
+    </h2>
+    <div class="body-text">
+      <p>Trabalhamos com valores fixos. Isso significa que, quanto mais você vende, menor é o impacto do nosso serviço dentro da sua operação.</p>
+      <p>Na prática, isso torna o crescimento muito mais saudável, porque você consegue manter uma margem adequada sem ver o custo aumentar proporcionalmente às vendas. Além disso, traz previsibilidade, o que facilita planejamento, controle financeiro e tomada de decisão no dia a dia.</p>
+    </div>
+  </div>
+  <img class="s9-graph reveal-scale tilt" src="assets/grafico.png" alt="Gráfico Marketplaces">
+</section>
+
+<!-- ========== SEÇÃO 10 — CASE ========== -->
+<section class="s10">
+  <div class="s10-head reveal-up">
+    <p class="eyebrow">+ CASES</p>
+    <h2 class="heading c-cyan">RESULTADOS COMPROVADOS</h2>
+  </div>
+  <div class="case-card tilt reveal-scale">
+    <h3>SAINT GERMAIN</h3>
+    <p class="case-intro">
+      A marca Saint Germain queria entrar no TikTok Shop desde o lançamento no Brasil.
+      Em parceria com a Elevate, estruturamos toda a operação do zero, do catálogo aos creators.
+    </p>
+    <p class="case-result">RESULTADO: de zero a R$1 milhão por mês no TikTok Shop.</p>
+    <div class="case-cols">
+      <div class="case-col">
+        <h4>OS DESAFIOS</h4>
+        <ul class="stagger">
+          <li><img src="assets/check-red.svg" alt=""><span>Canal novo, sem histórico de vendas na plataforma.</span></li>
+          <li><img src="assets/check-red.svg" alt=""><span>Necessidade de adaptar toda a comunicação pro formato de vídeo curto.</span></li>
+          <li><img src="assets/check-red.svg" alt=""><span>Concorrência já posicionada com grandes marcas no lançamento.</span></li>
+        </ul>
+      </div>
+      <div class="case-col">
+        <h4>O QUE FIZEMOS</h4>
+        <ul class="stagger">
+          <li><img src="assets/check-green.svg" alt=""><span>Estruturação completa da loja no TikTok Shop desde o dia 1.</span></li>
+          <li><img src="assets/check-green.svg" alt=""><span>Criação de conteúdo nativo pro formato da plataforma.</span></li>
+          <li><img src="assets/check-green.svg" alt=""><span>Campanhas de ads segmentadas com foco em conversão.</span></li>
+          <li><img src="assets/check-green.svg" alt=""><span>Estratégia de creators e afiliados pra amplificar alcance.</span></li>
+          <li><img src="assets/check-green.svg" alt=""><span>Otimização constante de catálogo e precificação.</span></li>
+        </ul>
+      </div>
+      <div class="case-col">
+        <h4>RESULTADOS OBTIDOS</h4>
+        <ul class="stagger">
+          <li><img src="assets/check-cyan.svg" alt=""><span>R$1 milhão/mês de faturamento no TikTok Shop.</span></li>
+          <li><img src="assets/check-cyan.svg" alt=""><span>Marca posicionada entre as top sellers da categoria.</span></li>
+          <li><img src="assets/check-cyan.svg" alt=""><span>Canal de vendas novo gerando receita consistente todo mês.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SEÇÃO 11 — FOUNDERS ========== -->
+<section class="s11">
+  <img class="s11-bg" src="assets/founders-bg.webp" alt="" data-parallax="0.12">
+  <div class="s11-content reveal-left">
+    <p class="eyebrow">QUEM SOMOS?</p>
+    <h2 class="heading">EDUARDO E GUILHERME</h2>
+    <div class="body-text">
+      <p>A Elevate nasceu da visão de <strong>dois profissionais apaixonados por performance e estratégia digital.</strong> Eduardo e Guilherme, fundadores, com <strong>mais de 8 anos</strong> de experiência no setor digital sendo os últimos 4 anos dedicados exclusivamente à gestão de marketplaces.</p>
+      <p>Quando o TikTok Shop chegou no Brasil, a Elevate foi uma das primeiras a entrar. Hoje, já temos clientes faturando pesado na plataforma enquanto a maioria ainda está tentando entender como funciona.</p>
+      <p>O time da Elevate é formado por especialistas em diferentes áreas do ecossistema, tráfego, conteúdo, creators, catálogo e dados, todos com a mão na massa todo dia.</p>
+    </div>
+  </div>
+  <div class="founder-name f-guilherme reveal-up" style="--d:200ms"><strong>GUILHERME</strong><br>DEGGAN</div>
+  <div class="founder-name f-eduardo reveal-up" style="--d:400ms"><strong>EDUARDO</strong><br>MARTINS</div>
+</section>
+
+<!-- ========== SEÇÃO 12 — DEPOIMENTOS ========== -->
+<section class="s12">
+  <div class="s12-head reveal-up">
+    <p class="eyebrow">+ DEPOIMENTOS</p>
+    <h2 class="heading c-red">FEEDBACKS DE CLIENTES</h2>
+  </div>
+  <div class="prints">
+    <img class="tilt" data-gsap src="assets/testimonial-02.webp" alt="" width="884" height="662">
+    <img class="tilt" data-gsap src="assets/testimonial-01.webp" alt="" width="1198" height="735">
+    <img class="tilt" data-gsap src="assets/testimonial-03.webp" alt="" width="918" height="323">
+  </div>
+  <a href="#forms" class="btn-green btn-center reveal-scale">Quero os mesmos Resultados →</a>
+</section>
+
+<!-- ========== SEÇÃO 13 — DIFERENCIAIS ========== -->
+<section class="s13">
+  <div class="s13-head reveal-up">
+    <p class="eyebrow">+ DIFERENCIAIS</p>
+    <h2 class="heading c-cyan">O QUE NOS DIFERENCIA?</h2>
+  </div>
+  <div class="dif-list">
+    <div class="dif" data-gsap>
+      <img src="assets/icon-diferencial.svg" alt="">
+      <div>
+        <h4>Primeiros a operar no TikTok Shop</h4>
+        <p>Enquanto a maioria ainda está estudando a plataforma, nós já temos clientes com resultado comprovado lá dentro.</p>
+      </div>
+    </div>
+    <div class="dif" data-gsap>
+      <img src="assets/icon-diferencial.svg" alt="">
+      <div>
+        <h4>Foco em resultados</h4>
+        <p>Estratégias sustentáveis para crescimento e rentabilidade dentro do TikTok Shop.</p>
+      </div>
+    </div>
+    <div class="dif" data-gsap>
+      <img src="assets/icon-diferencial.svg" alt="">
+      <div>
+        <h4>Transparência Total</h4>
+        <p>Relatórios claros, comunicação direta e acesso completo à operação da sua marca.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SEÇÃO 14 — FAQ ========== -->
+<section class="s14">
+  <div class="s14-left reveal-left">
+    <img class="s14-logo" src="assets/logo-white.webp" alt="Elevate">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="heading c-cyan">PERGUNTAS<br>FREQUENTES!</h2>
+    <a href="#forms" class="btn-cta">
+      QUERO FALAR COM UM ESPECIALISTA
+      <img src="assets/arrow-btn.svg" alt="">
+    </a>
+  </div>
+  <div class="s14-right reveal-right">
+    <details open>
+      <summary>O que exatamente a Elevate faz no TikTok Shop?<img src="assets/faq-chevron.svg" alt=""></summary>
+      <p>A Elevate é uma consultoria e assessoria especializada em operação completa de TikTok Shop. Gerenciamos ou te direcionamos em tudo: cadastro de produtos, criação de conteúdo, campanhas de ads, ativação de creators, gestão de lives, relatórios de performance e estratégia de crescimento, tudo para que você venda mais no TikTok Shop.</p>
+    </details>
+    <details>
+      <summary>Em quanto tempo vou ver resultados?<img src="assets/faq-chevron.svg" alt=""></summary>
+      <p>Depende do estágio atual da sua marca, mas normalmente os primeiros resultados aparecem já nas primeiras semanas de operação.</p>
+    </details>
+    <details>
+      <summary>Preciso produzir vídeos?<img src="assets/faq-chevron.svg" alt=""></summary>
+      <p>Nós cuidamos da estratégia de conteúdo. Em alguns planos também produzimos os vídeos; em outros, orientamos sua equipe.</p>
+    </details>
+    <details>
+      <summary>Vocês atendem qualquer tipo de marca?<img src="assets/faq-chevron.svg" alt=""></summary>
+      <p>Atendemos marcas de diversos segmentos, desde que haja potencial de escala dentro do TikTok Shop.</p>
+    </details>
+    <details>
+      <summary>A Elevate cuida de toda a operação no TikTok Shop?<img src="assets/faq-chevron.svg" alt=""></summary>
+      <p>Sim. Do cadastro do produto até a análise de performance, passando por ads, creators, catálogo e fulfillment.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ========================================
+     VERSÃO MOBILE — Design Figma
+     Visível apenas em ≤768px via mobile.css
+     ======================================== -->
+<div class="m-page">
+
+  <!-- M1 — HERO -->
+  <section class="ms1">
+    <img class="ms1-bg" src="assets/equipe-capa-mobile.png" alt="" width="786" height="1704">
+    <div class="ms1-overlay"></div>
+    <header class="ms1-header">
+      <img class="ms1-logo" src="assets/logo-white.webp" alt="Elevate Ecom" width="120" height="68">
+      <span class="ms1-tagline">SUA MARCA ACIMA NOS MARKETPLACES</span>
+    </header>
+    <div class="ms1-content">
+      <h1 class="ms1-title m-reveal">
+        SUA MARCA PRECISA DA MAIOR ASSESSORIA DE MARKETPLACE DO BRASIL
+      </h1>
+      <p class="ms1-sub m-reveal" style="--d:200ms">
+        Somos a operação por trás <strong>das marcas que mais crescem no TikTok Shop</strong>,
+        a plataforma que já cresceu <strong>26x</strong> em receita nos primeiros meses no Brasil.
+      </p>
+      <a href="#forms-m" class="m-btn-cta m-reveal" style="--d:400ms">
+        QUERO ESCALAR NO TIKTOK SHOP
+        <img src="assets/arrow-btn.svg" alt="" width="20" height="20">
+      </a>
+    </div>
+  </section>
+
+  <!-- M2 — TICKER -->
+  <section class="ms2">
+    <div class="ticker ticker-reverse">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+          <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+          <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+          <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+          <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+          <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        </div>
+        <div class="ticker-group" aria-hidden="true">
+          <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+          <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+          <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+          <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+          <span class="t-red">+300 CLIENTES ATIVOS</span><span>•</span>
+          <span class="t-cyan">+R$500M EM VENDAS GERADAS</span><span>•</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3 — ATENÇÃO + FORM -->
+  <section class="ms3">
+    <div class="glow glow-left"></div>
+    <div class="glow glow-right"></div>
+    <div class="ms3-text m-reveal">
+      <p class="eyebrow">ATENÇÃO</p>
+      <h2 class="ms3-heading">
+        <span class="c-cyan">NÃO SAIA AGORA!</span><br>
+        O TIKTOK SHOP JÁ FATURA MAIS DE
+        <span class="c-red">US$1 MILHÃO POR DIA NO BRASIL.</span><br><br>
+        VOCÊ NÃO PODE FICAR<br>DE FORA!
+      </h2>
+    </div>
+    <form id="forms-m" class="m-form-card m-reveal" style="--d:150ms"
+          onsubmit="event.preventDefault(); alert('Formulário enviado!');">
+      <label>Nome Completo<input type="text" name="nome" autocomplete="name"></label>
+      <label>E-mail *<input type="email" name="email" required autocomplete="email"></label>
+      <label>Telefone *<input type="tel" name="telefone" required autocomplete="tel"></label>
+      <label>Qual o nome da sua empresa?<input type="text" name="empresa" autocomplete="organization"></label>
+      <label>Qual o seu faturamento?<input type="text" name="faturamento"></label>
+      <label>Já vende em algum marketplace? *<input type="text" name="marketplace" required></label>
+      <button type="submit" class="btn-green">Quero falar com um Especialista</button>
+      <small>*Segurança total dos seus dados. Serão usados apenas para contato.</small>
+    </form>
+  </section>
+
+  <!-- M4 — SOBRE NÓS -->
+  <section class="ms4">
+    <div class="ms4-photos">
+      <img class="ms4-photo-main" src="assets/team-photo.webp"
+           alt="Equipe Elevate" width="393" height="300">
+    </div>
+    <div class="ms4-content">
+      <p class="eyebrow m-reveal">SOBRE NÓS</p>
+      <h2 class="ms4-heading m-reveal" style="--d:80ms">
+        A CONSULTORIA DE <span class="c-red">TIKTOK SHOP</span> PARCEIRA
+        <span class="c-cyan">DO SEU CRESCIMENTO</span>
+      </h2>
+      <div class="ms4-body m-reveal" style="--d:160ms">
+        <p>A Elevate não é uma agência de marketing. Somos uma consultoria especializada em operação de TikTok Shop e Marketplaces, do cadastro ao pedido entregue, do conteúdo ao resultado.</p>
+        <p>A operação completa da sua marca no TikTok Shop, conteúdo, ads, creators, catálogo e fulfillment, para que você pare de deixar dinheiro na mesa e comece a escalar de verdade.</p>
+        <p><strong>A ELEVATE É A PARCEIRA ESTRATÉGICA QUE SUA MARCA PRECISA PARA DOMINAR O TIKTOK SHOP.</strong></p>
+        <p>Nosso time multidisciplinar, formado por especialistas em tráfego, conteúdo nativo, gestão de catálogo, creators e inteligência de dados, trabalha em conjunto para que cada aspecto da sua presença no TikTok Shop seja otimizado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M6 — RESULTADOS -->
+  <section class="ms6">
+    <div class="ms-head m-reveal">
+      <p class="eyebrow">RESULTADOS</p>
+      <h2 class="ms-heading c-cyan">MAIS DE 300 MARCAS COM RESULTADOS.<br><span class="light">ISSO É ELEVATE.</span></h2>
+    </div>
+    <div class="ms6-stats">
+      <div class="ms6-stat m-reveal" style="--d:0ms">
+        <img src="assets/icon-money.svg" alt="" width="36" height="36">
+        <h3 data-count="500" data-prefix="+R$" data-suffix="M" data-final="+R$500M">+R$0M</h3>
+        <p>Em vendas geradas para nossos clientes.</p>
+      </div>
+      <div class="ms6-stat m-reveal" style="--d:100ms">
+        <img src="assets/icon-brands.svg" alt="" width="36" height="36">
+        <h3 data-count="300" data-prefix="+ DE " data-final="+ DE 300">+ DE 0</h3>
+        <p>Marcas atendidas.</p>
+      </div>
+      <div class="ms6-stat m-reveal" style="--d:200ms">
+        <img src="assets/icon-money.svg" alt="" width="36" height="36">
+        <h3 data-count="8" data-prefix="+ DE " data-suffix=" ANOS" data-final="+ DE 8 ANOS">+ DE 0 ANOS</h3>
+        <p>De experiência no Digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M7 — MÉTODO ELEVATE -->
+  <section class="ms7">
+    <div class="ms-head m-reveal">
+      <p class="eyebrow">O MÉTODO</p>
+      <h2 class="ms-heading c-red">NUNCA PARA DE VENDER</h2>
+    </div>
+    <img class="ms7-logo m-reveal" src="assets/logo-big.webp"
+         alt="Elevate Ecom" width="180" height="102" style="--d:100ms">
+    <div class="ms7-timeline">
+      <div class="ms7-item" style="--d:0ms">
+        <h4>DESCOBERTA</h4>
+        <p>Seu produto aparecendo pra quem nem sabia que precisava.</p>
+      </div>
+      <div class="ms7-item" style="--d:120ms">
+        <h4>CONTEÚDO</h4>
+        <p>Vídeos e lives que vendem sem parecer anúncio.</p>
+      </div>
+      <div class="ms7-item" style="--d:240ms">
+        <h4>CONVERSÃO</h4>
+        <p>Primeira compra convertida direto no app.</p>
+      </div>
+      <div class="ms7-item" style="--d:360ms">
+        <h4>CREATORS</h4>
+        <p>Influenciadores e afiliados amplificando sua marca.</p>
+      </div>
+      <div class="ms7-item" style="--d:480ms">
+        <h4>RETENÇÃO</h4>
+        <p>Clientes que voltam e compram de novo.</p>
+      </div>
+      <div class="ms7-item" style="--d:600ms">
+        <h4>MONETIZAÇÃO</h4>
+        <p>Resultado financeiro consistente todo mês.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M9 — PLANOS PERSONALIZADOS -->
+  <section class="ms9">
+    <div class="ms-head m-reveal">
+      <p class="eyebrow">PLANOS PERSONALIZADOS</p>
+      <h2 class="ms9-heading">
+        <span class="c-red">VOCÊ ESCOLHE A SOLUÇÃO CERTA</span>
+        PARA A FASE QUE
+        <span class="c-cyan">SUA MARCA VIVE HOJE.</span>
+      </h2>
+    </div>
+    <div class="ms9-body m-reveal" style="--d:100ms">
+      <p>Trabalhamos com valores fixos. Isso significa que, quanto mais você vende, menor é o impacto do nosso serviço dentro da sua operação.</p>
+      <p>Na prática, isso torna o crescimento muito mais saudável, porque você consegue manter uma margem adequada sem ver o custo aumentar proporcionalmente às vendas. Além disso, traz previsibilidade, o que facilita planejamento, controle financeiro e tomada de decisão no dia a dia.</p>
+    </div>
+    <img class="ms9-graph m-reveal" src="assets/grafico.png"
+         alt="Gráfico Marketplaces" width="313" height="313" style="--d:200ms">
+  </section>
+
+  <!-- M10 — CASES -->
+  <section class="ms10">
+    <div class="ms-head m-reveal">
+      <p class="eyebrow">+ CASES</p>
+      <h2 class="ms-heading c-cyan">RESULTADOS COMPROVADOS</h2>
+    </div>
+    <div class="ms10-card m-reveal" style="--d:80ms">
+      <h3 class="ms10-brand">SAINT GERMAIN</h3>
+      <p class="ms10-intro">A marca Saint Germain queria entrar no TikTok Shop desde o lançamento no Brasil. Em parceria com a Elevate, estruturamos toda a operação do zero, do catálogo aos creators.</p>
+      <p class="ms10-result">RESULTADO: de zero a R$1 milhão por mês no TikTok Shop.</p>
+      <div class="ms10-col">
+        <h4>OS DESAFIOS</h4>
+        <ul>
+          <li><img src="assets/check-red.svg" alt="" width="18" height="18"><span>Canal novo, sem histórico de vendas na plataforma.</span></li>
+          <li><img src="assets/check-red.svg" alt="" width="18" height="18"><span>Necessidade de adaptar toda a comunicação pro formato de vídeo curto.</span></li>
+          <li><img src="assets/check-red.svg" alt="" width="18" height="18"><span>Concorrência já posicionada com grandes marcas no lançamento.</span></li>
+        </ul>
+      </div>
+      <div class="ms10-col">
+        <h4>O QUE FIZEMOS:</h4>
+        <ul>
+          <li><img src="assets/check-green.svg" alt="" width="18" height="18"><span>Estruturação completa da loja no TikTok Shop desde o dia 1.</span></li>
+          <li><img src="assets/check-green.svg" alt="" width="18" height="18"><span>Criação de conteúdo nativo pro formato da plataforma.</span></li>
+          <li><img src="assets/check-green.svg" alt="" width="18" height="18"><span>Campanhas de ads segmentadas com foco em conversão.</span></li>
+          <li><img src="assets/check-green.svg" alt="" width="18" height="18"><span>Estratégia de creators e afiliados pra amplificar alcance.</span></li>
+          <li><img src="assets/check-green.svg" alt="" width="18" height="18"><span>Otimização constante de catálogo e precificação.</span></li>
+        </ul>
+      </div>
+      <div class="ms10-col">
+        <h4>RESULTADOS OBTIDOS:</h4>
+        <ul>
+          <li><img src="assets/check-cyan.svg" alt="" width="18" height="18"><span>R$1 milhão/mês de faturamento no TikTok Shop.</span></li>
+          <li><img src="assets/check-cyan.svg" alt="" width="18" height="18"><span>Marca posicionada entre as top sellers da categoria.</span></li>
+          <li><img src="assets/check-cyan.svg" alt="" width="18" height="18"><span>Canal de vendas novo gerando receita consistente todo mês.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- M11 — FOUNDERS -->
+  <section class="ms11">
+    <div class="ms11-content">
+      <p class="eyebrow m-reveal">QUEM SOMOS?</p>
+      <h2 class="ms11-heading m-reveal" style="--d:80ms">EDUARDO E GUILHERME</h2>
+      <div class="ms11-body m-reveal" style="--d:160ms">
+        <p>A Elevate nasceu da visão de <strong>dois profissionais apaixonados por performance e estratégia digital.</strong> Eduardo e Guilherme, fundadores, com <strong>mais de 8 anos</strong> de experiência no setor digital sendo os últimos 4 anos dedicados exclusivamente à gestão de marketplaces.</p>
+        <p>Quando o TikTok Shop chegou no Brasil, a Elevate foi uma das primeiras a entrar. Hoje, já temos clientes faturando pesado na plataforma enquanto a maioria ainda está tentando entender como funciona.</p>
+        <p>O time da Elevate é formado por especialistas em diferentes áreas do ecossistema, tráfego, conteúdo, creators, catálogo e dados, todos com a mão na massa todo dia.</p>
+      </div>
+    </div>
+    <div class="ms11-photos">
+      <img class="ms11-photo" src="assets/founders-bg.webp"
+           alt="Eduardo e Guilherme — Founders Elevate" width="393" height="400">
+      <div class="ms11-name ms11-guilherme"><strong>GUILHERME</strong><br>DEGGAN</div>
+      <div class="ms11-name ms11-eduardo"><strong>EDUARDO</strong><br>MARTINS</div>
+    </div>
+  </section>
+
+  <!-- M12 — DEPOIMENTOS -->
+  <section class="ms12">
+    <div class="ms-head m-reveal">
+      <p class="eyebrow">+ DEPOIMENTOS</p>
+      <h2 class="ms-heading c-red">FEEDBACKS DE CLIENTES</h2>
+    </div>
+    <div class="ms12-carousel">
+      <img src="assets/testimonial-02.webp" alt="" width="884" height="662">
+      <img src="assets/testimonial-01.webp" alt="" width="1198" height="735">
+      <img src="assets/testimonial-03.webp" alt="" width="918" height="323">
+    </div>
+  </section>
+
+  <!-- M13 — DIFERENCIAIS -->
+  <section class="ms13">
+    <div class="ms-head m-reveal">
+      <p class="eyebrow">+ DIFERENCIAIS</p>
+      <h2 class="ms-heading c-cyan">O QUE NOS DIFERENCIA?</h2>
+    </div>
+    <div class="ms13-list">
+      <div class="ms13-card m-reveal" style="--d:0ms">
+        <img src="assets/check-cyan.svg" alt="" width="36" height="36">
+        <h4>Primeiros a operar no TikTok Shop</h4>
+        <p>Enquanto a maioria ainda está estudando a plataforma, nós já temos clientes com resultado comprovado lá dentro.</p>
+      </div>
+      <div class="ms13-card m-reveal" style="--d:120ms">
+        <img src="assets/check-cyan.svg" alt="" width="36" height="36">
+        <h4>Foco em resultados</h4>
+        <p>Estratégias sustentáveis para crescimento e rentabilidade dentro do TikTok Shop.</p>
+      </div>
+      <div class="ms13-card m-reveal" style="--d:240ms">
+        <img src="assets/check-cyan.svg" alt="" width="36" height="36">
+        <h4>Transparência Total</h4>
+        <p>Atualizações constantes sobre o desempenho da sua operação.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M14 — FAQ -->
+  <section class="ms14">
+    <div class="ms-head m-reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="ms-heading c-cyan">PERGUNTAS FREQUENTES</h2>
+    </div>
+    <div class="ms14-accordion">
+      <details open>
+        <summary>O que exatamente a Elevate faz no TikTok Shop?
+          <img src="assets/faq-chevron.svg" alt="" width="16" height="10">
+        </summary>
+        <div class="faq-body"><div class="faq-inner">
+          <p>A Elevate é uma consultoria e assessoria especializada em operação completa de TikTok Shop. Gerenciamos ou te direcionamos em tudo: cadastro de produtos, criação de conteúdo, campanhas de ads, ativação de creators, gestão de lives, relatórios de performance e estratégia de crescimento, tudo para que você venda mais no TikTok Shop.</p>
+        </div></div>
+      </details>
+      <details>
+        <summary>Em quanto tempo vou ver resultados?
+          <img src="assets/faq-chevron.svg" alt="" width="16" height="10">
+        </summary>
+        <div class="faq-body"><div class="faq-inner">
+          <p>Depende do estágio atual da sua marca, mas normalmente os primeiros resultados aparecem já nas primeiras semanas de operação.</p>
+        </div></div>
+      </details>
+      <details>
+        <summary>Preciso produzir vídeos?
+          <img src="assets/faq-chevron.svg" alt="" width="16" height="10">
+        </summary>
+        <div class="faq-body"><div class="faq-inner">
+          <p>Nós cuidamos da estratégia de conteúdo. Em alguns planos também produzimos os vídeos; em outros, orientamos sua equipe.</p>
+        </div></div>
+      </details>
+      <details>
+        <summary>A Elevate cuida de toda a operação no TikTok Shop?
+          <img src="assets/faq-chevron.svg" alt="" width="16" height="10">
+        </summary>
+        <div class="faq-body"><div class="faq-inner">
+          <p>Sim. Do cadastro do produto até a análise de performance, passando por ads, creators, catálogo e fulfillment.</p>
+        </div></div>
+      </details>
+    </div>
+    <a href="#forms-m" class="m-btn-cta ms14-cta m-reveal">
+      QUERO FALAR COM UM ESPECIALISTA
+      <img src="assets/arrow-btn.svg" alt="" width="20" height="20">
+    </a>
+  </section>
+
+</div><!-- /.m-page -->
+
+<script src="animations.js" defer></script>
+</body>
+</html>
