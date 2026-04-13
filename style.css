@@ -553,7 +553,7 @@ img { max-width: 100%; display: block; }
 /* ===== SEÇÃO 11 — FOUNDERS ===== */
 .s11 {
   position: relative;
-  min-height: 900px;
+  height: 900px;
   background: #000;
   overflow: hidden;
   border-top: 2px solid rgba(37,244,238,.35);
@@ -582,11 +582,11 @@ img { max-width: 100%; display: block; }
 }
 .s11-bg {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  top: 0;
+  right: 0;
   height: 100%;
-  object-fit: cover;
-  object-position: right center;
+  width: auto;
+  max-width: none;
   z-index: 1;
 }
 .s11-content {
@@ -683,18 +683,8 @@ img { max-width: 100%; display: block; }
   letter-spacing: 2px;
 }
 .founder-name br { display: none; }
-.f-guilherme {
-  top: min(395px, calc(450px - 2.8vw));
-  right: min(max(840px, 43.75vw), calc(100% - 200px));
-  left: auto;
-  translate: 50% 0;
-}
-.f-eduardo {
-  top: max(660px, calc(450px + 10.94vw));
-  right: max(440px, 22.92vw);
-  left: auto;
-  translate: 50% 0;
-}
+.f-guilherme { top: 395px; right: 840px; left: auto; translate: 50% 0; }
+.f-eduardo   { top: 660px; right: 440px; left: auto; translate: 50% 0; }
 
 /* ===== SEÇÃO 12 — DEPOIMENTOS ===== */
 .s12 {
