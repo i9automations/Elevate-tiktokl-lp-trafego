@@ -580,21 +580,14 @@ img { max-width: 100%; display: block; }
   background: rgba(255,255,255,.045);
   clip-path: polygon(0 22%, 100% 0, 82% 100%, 24% 100%);
 }
-.s11-bg-wrap {
-  position: absolute;
-  top: 0;
-  right: 0;
-  height: 100%;
-  aspect-ratio: 1920 / 900;
-  z-index: 1;
-}
 .s11-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: right center;
+  z-index: 1;
 }
 .s11-content {
   position: relative;
@@ -690,8 +683,8 @@ img { max-width: 100%; display: block; }
   letter-spacing: 2px;
 }
 .founder-name br { display: none; }
-.f-guilherme { top: 43.89%; left: 56.25%; }
-.f-eduardo   { top: 73.33%; left: 77.08%; }
+.f-guilherme { top: 395px; left: auto; right: min(840px, calc(100% - 200px)); translate: 50% 0; }
+.f-eduardo   { top: 660px; left: auto; right: 440px; translate: 50% 0; }
 
 /* ===== SEÇÃO 12 — DEPOIMENTOS ===== */
 .s12 {
