@@ -683,8 +683,18 @@ img { max-width: 100%; display: block; }
   letter-spacing: 2px;
 }
 .founder-name br { display: none; }
-.f-guilherme { top: 395px; left: auto; right: min(840px, calc(100% - 200px)); translate: 50% 0; }
-.f-eduardo   { top: 660px; left: auto; right: 440px; translate: 50% 0; }
+.f-guilherme {
+  top: min(395px, calc(450px - 2.8vw));
+  right: min(max(840px, 43.75vw), calc(100% - 200px));
+  left: auto;
+  translate: 50% 0;
+}
+.f-eduardo {
+  top: max(660px, calc(450px + 10.94vw));
+  right: max(440px, 22.92vw);
+  left: auto;
+  translate: 50% 0;
+}
 
 /* ===== SEÇÃO 12 — DEPOIMENTOS ===== */
 .s12 {
