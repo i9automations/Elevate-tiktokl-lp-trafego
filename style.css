@@ -635,15 +635,20 @@ img { max-width: 100%; display: block; }
 .founder-name {
   position: absolute;
   z-index: 4;
-  width: 155px;
-  min-height: 60px;
-  padding: 10px 14px;
+  width: 165px;
+  min-height: 64px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
   white-space: nowrap;
   font-size: 13px;
-  line-height: 1.35;
+  line-height: 1.2;
   text-align: center;
   font-weight: 300;
-  letter-spacing: 5px;
+  letter-spacing: 4px;
   color: #fff;
   background:
     linear-gradient(135deg, rgba(254,44,85,.22), rgba(3,8,12,.82) 42%, rgba(37,244,238,.18)),
@@ -676,10 +681,10 @@ img { max-width: 100%; display: block; }
   font-size: 18px;
   line-height: 1.1;
   letter-spacing: 2px;
-  margin-bottom: 4px;
 }
-.f-guilherme { top: 395px; left: clamp(980px, 62vw, 1080px); }
-.f-eduardo   { top: 660px; left: clamp(1240px, 78vw, 1480px); }
+.founder-name br { display: none; }
+.f-guilherme { top: 395px; left: calc(100% - clamp(840px, 43.75vw, 1100px)); }
+.f-eduardo   { top: 660px; left: calc(100% - clamp(440px, 22.92vw, 580px)); }
 
 /* ===== SEÇÃO 12 — DEPOIMENTOS ===== */
 .s12 {
