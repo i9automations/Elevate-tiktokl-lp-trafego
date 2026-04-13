@@ -670,22 +670,13 @@ img { max-width: 100%; display: block; }
   mask-composite: exclude;
   pointer-events: none;
 }
-.founder-name::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: 5px;
-  width: 78px;
-  height: 2px;
-  transform: translateX(-50%);
-  background: linear-gradient(90deg, transparent, var(--red), var(--cyan), transparent);
-  box-shadow: 0 0 18px rgba(37,244,238,.45), 0 0 18px rgba(254,44,85,.35);
-}
 .founder-name strong {
   display: block;
   font-weight: 600;
   font-size: 18px;
   line-height: 1.1;
+  letter-spacing: 2px;
+  margin-bottom: 4px;
 }
 .f-guilherme { top: 395px; left: clamp(980px, 62vw, 1080px); }
 .f-eduardo   { top: 660px; left: clamp(1240px, 78vw, 1480px); }

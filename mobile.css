@@ -592,18 +592,7 @@
   mask-composite: exclude;
   pointer-events: none;
 }
-.ms11-name::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: 3px;
-  width: 48px;
-  height: 1px;
-  transform: translateX(-50%);
-  background: linear-gradient(90deg, transparent, var(--red), var(--cyan), transparent);
-  box-shadow: 0 0 12px rgba(37,244,238,.45), 0 0 12px rgba(254,44,85,.35);
-}
-.ms11-name strong { display: block; font-weight: 600; font-size: 9px; line-height: 1.1; }
+.ms11-name strong { display: block; font-weight: 600; font-size: 9px; line-height: 1.1; letter-spacing: 1.5px; margin-bottom: 2px; }
 .ms11-guilherme { top: 250px; left: 15%; }
 .ms11-eduardo   { top: 318px; left: 86%; }
 
