@@ -390,18 +390,30 @@
       );
     }
 
-    // --- Counters nos stats mobile (dispara quando visível) ---
-    const counterIO = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        if (!e.target.dataset.counted) {
-          e.target.dataset.counted = '1';
-          runCounter(e.target);
+    // --- Counters nos stats mobile ---
+    // Observa o CONTAINER (não os h3 filhos) para evitar bug do iOS Safari
+    // com IntersectionObserver em filhos de elementos com 3D transform (rotateX do GSAP)
+    function fireCounters() {
+      document.querySelectorAll('.ms6-stat h3[data-count]').forEach(el => {
+        if (!el.dataset.counted) {
+          el.dataset.counted = '1';
+          runCounter(el);
         }
-        counterIO.unobserve(e.target);
       });
-    }, { threshold: 0 });
-    document.querySelectorAll('.ms6-stat h3[data-count]').forEach(el => counterIO.observe(el));
+    }
+    const statsContainer = document.querySelector('.ms6-stats');
+    if (statsContainer) {
+      const statsIO = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (!e.isIntersecting) return;
+          setTimeout(fireCounters, 400); // aguarda início da animação GSAP
+          statsIO.disconnect();
+        });
+      }, { threshold: 0.1 });
+      statsIO.observe(statsContainer);
+    }
+    // Fallback: 3s após load, força counters caso IO nunca dispare (iOS quirk)
+    setTimeout(fireCounters, 3000);
 
   } // end isMobile
 })();
