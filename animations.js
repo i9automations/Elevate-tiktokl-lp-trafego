@@ -324,7 +324,15 @@
           opacity: 1, y: 0, rotateX: 0,
           stagger: 0.14, duration: 0.85, ease: 'power3.out',
           transformPerspective: 1000, transformOrigin: 'center bottom',
-          scrollTrigger: { trigger: '.ms6-stats', start: 'top 80%' }
+          scrollTrigger: { trigger: '.ms6-stats', start: 'top 80%' },
+          onComplete: () => {
+            document.querySelectorAll('.ms6-stat h3[data-count]').forEach(el => {
+              if (!el.dataset.counted) {
+                el.dataset.counted = '1';
+                runCounter(el);
+              }
+            });
+          }
         }
       );
 
@@ -386,10 +394,13 @@
     const counterIO = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (!e.isIntersecting) return;
-        runCounter(e.target);
+        if (!e.target.dataset.counted) {
+          e.target.dataset.counted = '1';
+          runCounter(e.target);
+        }
         counterIO.unobserve(e.target);
       });
-    }, { threshold: 0.3 });
+    }, { threshold: 0 });
     document.querySelectorAll('.ms6-stat h3[data-count]').forEach(el => counterIO.observe(el));
 
   } // end isMobile
