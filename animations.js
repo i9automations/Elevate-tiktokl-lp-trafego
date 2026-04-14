@@ -75,6 +75,7 @@
     const target = parseFloat(el.dataset.count);
     const prefix = el.dataset.prefix || '';
     const suffix = el.dataset.suffix || '';
+    el.textContent = `${prefix}0${suffix}`; // reset antes de animar
     const dur = 1600, start = performance.now();
     const step = (t) => {
       const p = Math.min(1, (t - start) / dur);
