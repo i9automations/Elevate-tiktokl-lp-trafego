@@ -215,6 +215,14 @@
   flex-direction: column;
   gap: 10px;
 }
+.m-form-card:has(.ghl-iframe) {
+  padding: 0;
+  overflow: hidden;
+  align-self: flex-start;
+}
+.m-form-card .ghl-iframe {
+  height: 750px;
+}
 .m-form-card label {
   display: flex;
   flex-direction: column;

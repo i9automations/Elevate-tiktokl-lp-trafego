@@ -96,28 +96,9 @@
       DE FORA!
     </h2>
   </div>
-  <form id="forms" class="form-card reveal-up" onsubmit="event.preventDefault(); alert('Formulário enviado!');">
-    <label>Nome Completo
-      <input type="text" name="nome">
-    </label>
-    <label>E-mail *
-      <input type="email" name="email" required>
-    </label>
-    <label>Telefone *
-      <input type="tel" name="telefone" required>
-    </label>
-    <label>Qual o nome da sua empresa?
-      <input type="text" name="empresa">
-    </label>
-    <label>Qual o seu faturamento?
-      <input type="text" name="faturamento">
-    </label>
-    <label>Já vende em algum marketplace? *
-      <input type="text" name="marketplace" required>
-    </label>
-    <button type="submit" class="btn-green">Quero falar com um Especialista</button>
-    <small>*Segurança total dos seus dados. Serão usados apenas para contato.</small>
-  </form>
+  <div id="forms" class="form-card reveal-up">
+    <iframe src="https://api.leadconnectorhq.com/widget/survey/yJs74RyB29lu22EOJTjA" class="ghl-iframe" scrolling="no" id="yJs74RyB29lu22EOJTjA" title="Formulário de contato"></iframe>
+  </div>
 </section>
 
 <!-- ========== SEÇÃO 4 — SOBRE NÓS ========== -->
@@ -422,17 +403,9 @@
         VOCÊ NÃO PODE FICAR<br>DE FORA!
       </h2>
     </div>
-    <form id="forms-m" class="m-form-card m-reveal" style="--d:150ms"
-          onsubmit="event.preventDefault(); alert('Formulário enviado!');">
-      <label>Nome Completo<input type="text" name="nome" autocomplete="name"></label>
-      <label>E-mail *<input type="email" name="email" required autocomplete="email"></label>
-      <label>Telefone *<input type="tel" name="telefone" required autocomplete="tel"></label>
-      <label>Qual o nome da sua empresa?<input type="text" name="empresa" autocomplete="organization"></label>
-      <label>Qual o seu faturamento?<input type="text" name="faturamento"></label>
-      <label>Já vende em algum marketplace? *<input type="text" name="marketplace" required></label>
-      <button type="submit" class="btn-green">Quero falar com um Especialista</button>
-      <small>*Segurança total dos seus dados. Serão usados apenas para contato.</small>
-    </form>
+    <div id="forms-m" class="m-form-card m-reveal" style="--d:150ms">
+      <iframe src="https://api.leadconnectorhq.com/widget/survey/yJs74RyB29lu22EOJTjA" class="ghl-iframe" scrolling="no" id="ghl-form-mobile" title="Formulário de contato"></iframe>
+    </div>
   </section>
 
   <!-- M4 — SOBRE NÓS -->
@@ -680,5 +653,6 @@
 </div><!-- /.m-page -->
 
 <script src="animations.js" defer></script>
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </body>
 </html>
