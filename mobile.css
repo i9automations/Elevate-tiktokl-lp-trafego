@@ -215,13 +215,32 @@
   flex-direction: column;
   gap: 10px;
 }
-.m-form-card:has(.ghl-iframe) {
-  padding: 0;
-  overflow: hidden;
-  align-self: flex-start;
+.m-form-card select {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  background: rgba(255,255,255,.05) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='rgba(255,255,255,.45)' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 36px 12px 12px;
+  font-size: 15px;
+  color: rgba(255,255,255,.45);
+  font-family: inherit;
+  outline: none;
+  min-height: 44px;
+  touch-action: manipulation;
+  cursor: pointer;
+  transition: background-color .2s, box-shadow .22s;
 }
-.m-form-card .ghl-iframe {
-  height: 750px;
+.m-form-card select.filled,
+.m-form-card select:focus { color: #fff; }
+.m-form-card select:focus {
+  background-color: rgba(37,244,238,.08);
+  box-shadow: 0 0 20px rgba(37,244,238,.22), inset 0 0 0 1px rgba(37,244,238,.32);
+}
+.m-form-card select option { background: #1a1a1a; color: #fff; }
+.m-form-card input.field-error {
+  box-shadow: 0 0 16px rgba(254,44,85,.45), inset 0 0 0 1px rgba(254,44,85,.55);
 }
 .m-form-card label {
   display: flex;
