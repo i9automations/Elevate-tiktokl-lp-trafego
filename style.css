@@ -387,6 +387,145 @@ img { max-width: 100%; display: block; }
   margin-top: 8px;
 }
 
+/* ===== FORMULARIO GHL EM POPUP ===== */
+.funnel-card {
+  align-items: center;
+  justify-content: center;
+  min-height: 430px;
+  padding: 42px 30px;
+  text-align: center;
+}
+.funnel-copy {
+  max-width: 430px;
+  color: rgba(255,255,255,.78);
+  font-size: 19px;
+  font-weight: 300;
+  line-height: 1.45;
+  margin: 14px auto 16px;
+}
+.funnel-card .funnel-open {
+  width: 100%;
+  max-width: 430px;
+  margin-top: 8px;
+}
+.funnel-card small {
+  color: rgba(255,255,255,.72);
+}
+.funnel-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .22s var(--ease-out);
+}
+.funnel-modal.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.funnel-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.78);
+  backdrop-filter: blur(8px);
+}
+.funnel-modal__dialog {
+  position: relative;
+  width: min(920px, 94vw);
+  height: min(820px, 88dvh);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #050505;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 14px;
+  box-shadow: 0 24px 90px rgba(0,0,0,.55), 0 0 60px rgba(37,244,238,.16);
+  transform: translateY(18px) scale(.98);
+  transition: transform .22s var(--ease-out);
+  color-scheme: dark;
+  scrollbar-color: var(--cyan-2) rgba(255,255,255,.08);
+  scrollbar-width: thin;
+}
+.funnel-modal.is-open .funnel-modal__dialog {
+  transform: translateY(0) scale(1);
+}
+.funnel-modal__header {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px 18px 14px 22px;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+  background: linear-gradient(90deg, rgba(254,44,85,.14), rgba(37,244,238,.1));
+}
+.funnel-modal__eyebrow {
+  color: rgba(255,255,255,.58);
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+.funnel-modal__header h2 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.funnel-modal__close {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+  transition: background .2s var(--ease-out), transform .2s var(--ease-out);
+}
+.funnel-modal__close:hover {
+  background: rgba(254,44,85,.28);
+  transform: scale(1.04);
+}
+.funnel-modal__body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #02090b 0%, #123142 55%, #bfefff 100%);
+}
+.funnel-modal__iframe {
+  display: block;
+  width: calc(100% + 22px);
+  height: 100%;
+  border: 0;
+  margin-right: -22px;
+  background: #fff;
+}
+body.funnel-modal-open {
+  overflow: hidden;
+}
+.funnel-modal__dialog::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.funnel-modal__dialog::-webkit-scrollbar-track {
+  background: rgba(5,5,5,.88);
+}
+.funnel-modal__dialog::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--red), var(--cyan-2));
+  border: 2px solid rgba(5,5,5,.88);
+  border-radius: 999px;
+}
+
 /* ===== SEÇÃO 4 — SOBRE NÓS ===== */
 .s4 {
   position: relative;
